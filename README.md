@@ -1,9 +1,12 @@
 # Anmol Maniyar
 
+<a href="https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8">
+  <img src="badges/AWS%20Certified%20ML%20Associate.png" width="110" alt="AWS Certified Machine Learning Engineer Associate" align="right" />
+</a>
+
 I build software focused on local-first AI infrastructure, low-latency speech pipelines, and scalable data systems.
 
 <p>
-  <a href="https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8"><img src="https://img.shields.io/badge/AWS%20Certified-ML%20Associate-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Certified Machine Learning Engineer Associate"/></a>
   <a href="https://linkedin.com/in/anmol-maniyar"><img src="https://img.shields.io/badge/LinkedIn-Anmol%20Maniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:amaniyar000@gmail.com"><img src="https://img.shields.io/badge/Email-amaniyar000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
