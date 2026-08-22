@@ -22,8 +22,7 @@ I build software focused on local-first AI infrastructure, low-latency speech pi
 
 ### Credentials
 
-* **AWS Certified Machine Learning – Specialty** · [Verify on Credly](https://www.credly.com/)
-* **Data & Cloud Analytics** · [Verify on Certly](https://certly.io/)
+* **AWS Certified Machine Learning – Associate** · [Verify on Credly](https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8)
 
 ---
 
