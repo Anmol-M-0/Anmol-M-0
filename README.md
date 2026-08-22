@@ -6,7 +6,7 @@
 
 ---
 
-I design and build production-grade software systems across AI infrastructure, data engineering, cloud platforms, and distributed backends. My work focuses on turning ML and data workloads into reliable, high-throughput software architectures: hybrid vector retrieval, analytical data platforms, constrained on-device inference, and resilient asynchronous services.
+I design and build production-grade software systems across AI infrastructure, data engineering, cloud platforms, and distributed backends. My focus is on turning machine learning models and analytical data pipelines into reliable, low-latency, and observable systems.
 
 ---
 
@@ -14,47 +14,35 @@ I design and build production-grade software systems across AI infrastructure, d
 
 | Domain | Architectural Focus | Primary Technologies |
 | :--- | :--- | :--- |
-| **AI Infrastructure** | Hybrid vector retrieval (SQL + ANN), Reciprocal Rank Fusion, multimodal embeddings, ONNX model serving, offline inference runtimes | ONNX Runtime, `sqlite-vec`, BGE, CLIP, PyTorch, Whisper, Gemma, Qwen |
-| **Data Engineering** | Scalable ETL/ELT pipelines, analytical data warehousing, query plan optimization, partitioning, schema lineage, batch & stream processing | Snowflake, PostgreSQL, SQL, Redis, SQLite |
-| **Distributed Systems** | High-throughput async microservices, connection pooling, caching strategies, containerized infrastructure, POSIX systems | Python 3.12, FastAPI, Rust, C++20, Docker, Nginx, Linux |
-| **Cloud & Platform** | Cloud-native deployment, ML infrastructure, automated testing pipelines, reverse proxy routing | AWS (SageMaker, S3, EC2, Lambda), Microsoft Azure |
+| **AI Infrastructure & Edge ML** | Local-first speech runtimes, on-device neural TTS/STT, ONNX Runtime execution, model quantization, voice activity detection | ONNX Runtime, `whisper.cpp`, Silero VAD, Supertonic-3, Kitten TTS, PyTorch |
+| **Data Engineering & Warehousing** | Analytical data modeling, ETL/ELT pipelines, query optimization, partitioning, schema migration, relational persistence | Snowflake, PostgreSQL, Advanced SQL, Redis, SQLite |
+| **Cloud & Infrastructure** | Cloud-native deployment, containerization, reverse proxying, TLS automation, secure edge tunneling | AWS (EC2, S3, SageMaker, Lambda), Microsoft Azure, Docker, Nginx, Linux |
+| **Distributed Systems & Backends** | High-throughput asynchronous APIs, event-driven architectures, systemd daemon lifecycles, structured logging | Python 3.12, FastAPI, AsyncIO, Rust, C++20, REST, WebSockets |
 
 ---
 
-### Selected Systems & Engineering Projects
+### Featured Open-Source Systems
 
-#### [Hybrid AI Vector Retrieval Engine](https://github.com/Anmol-M-0/chatgpt_suite)
-*AI Infrastructure · Semantic Search · Vector Retrieval*
+#### [VirindaAI](https://github.com/Anmol-M-0/VirindaAI)
+*Local-First Ambient Desktop AI Assistant & Speech Runtime for Linux*
 
-* **Architecture**: Local-first retrieval engine combining deterministic SQL filtering, BGE/CLIP multimodal embeddings, `sqlite-vec` Approximate Nearest Neighbor (ANN) search, Reciprocal Rank Fusion (RRF), and feature-aware candidate ranking.
-* **Engineering Metrics**: $p95 < 45\text{ms}$ retrieval latency across $100\text{k}+$ vectors; $+35\%$ MRR relevance improvement over naive cosine similarity; zero external cloud embedding runtime dependency.
+* **Architecture**: Asynchronous voice interaction runtime featuring push-to-talk microphone capture (`pw-record`/ALSA), local speech-to-text with `whisper.cpp` and Silero VAD, quantized neural speech synthesis (`Supertonic 3` and `Kitten TTS` ONNX engines), and modular intent routing.
+* **Engineering Highlights**: 100% offline execution with zero external cloud dependencies, sub-200ms neural voice synthesis, background Linux systemd daemon integration, and automated CI test suites across Python 3.11–3.13.
 
-#### [Scalable Data Engineering & Warehouse Platform](https://github.com/Anmol-M-0/google-client)
-*Data Engineering · Snowflake · Analytical SQL · ETL/ELT*
+#### [MarinaAI](https://github.com/Anmol-M-0/MarinaAI)
+*Zero-UI Ambient Desktop AI Assistant Architecture*
 
-* **Architecture**: Cloud analytical platform orchestrating batch and streaming ingestion pipelines, incremental ETL/ELT transformations, analytical SQL with window functions and query optimization, and automated data quality checks.
-* **Engineering Metrics**: $10\text{M}+$ events/day ingestion capacity, sub-second analytical query execution, effectively-once processing guarantees under burst workloads.
-
-#### [PhoneAssist — On-Device ML & Speech Engine](https://github.com/Anmol-M-0/selenium-automation-suite)
-*On-Device ML · Offline Speech Processing · Constrained Inference*
-
-* **Architecture**: Local inference pipeline for speech recognition and language modeling under constrained compute and battery budgets, leveraging `Whisper` STT and quantized `Gemma`/`Qwen` LLMs.
-* **Engineering Metrics**: $100\%$ offline execution, $14.2\text{ tok/s}$ local decode speed, $< 1.8\text{GB}$ peak RSS, $40\%$ reduction in background battery consumption.
-
-#### [High-Throughput Microservices Platform](https://github.com/Anmol-M-0/google-client)
-*Distributed Systems · Backend Infrastructure · Concurrency*
-
-* **Architecture**: Production asynchronous microservice suite fronted by Nginx reverse proxy, PostgreSQL relational persistence, Redis caching layers, connection pooling, and structured logging.
-* **Engineering Metrics**: $1,200+\text{ QPS}$ throughput, $99.9\%$ availability under stress testing, sub-$15\text{ms}$ p50 response latency.
+* **Architecture**: Local-first voice pipeline designed for low-power continuous listening, wake-word detection, and ambient desktop assistance with privacy-preserving on-device processing.
+* **Engineering Highlights**: Native Linux desktop integration, modular audio subsystem isolation, and zero-telemetry edge computing.
 
 ---
 
 ### Technical Capabilities
 
 * **Languages**: Python 3.12, SQL, Rust, C++20, Bash
-* **AI & ML Infrastructure**: ONNX Runtime, `sqlite-vec`, PyTorch, Whisper, Gemma, Qwen, BGE, CLIP, Vector Search, RRF Ranking, Model Lineage
-* **Data Engineering & Storage**: Snowflake, PostgreSQL, Advanced SQL (Window Functions, CTEs, Query Optimization, Partitioning), Redis, SQLite, Batch & Streaming ETL
-* **Backend & Distributed Systems**: FastAPI, AsyncIO, REST APIs, WebSockets, Connection Pooling, Caching, Docker, Nginx, Linux Systems
+* **AI & Machine Learning**: ONNX Runtime, Whisper (`whisper.cpp`), Silero VAD, Neural TTS (Supertonic-3, Kitten), PyTorch, Quantization, Edge Inference
+* **Data Engineering & Storage**: Snowflake, PostgreSQL 16, Advanced SQL (Window Functions, CTEs, Index Tuning, Partitioning), Redis, SQLite
+* **Infrastructure & DevOps**: Docker, Docker Compose, Nginx (Reverse Proxy & SSL/TLS), Linux / POSIX, systemd Daemons, Git, CI/CD Pipelines
 * **Cloud Platforms**: Amazon Web Services (AWS), Microsoft Azure
 
 ---
@@ -63,7 +51,6 @@ I design and build production-grade software systems across AI infrastructure, d
 
 * **AWS Certified Machine Learning – Specialty** — Amazon Web Services · [Verify Credential](https://www.credly.com/)
 * **Data Engineering & Cloud Analytics** — Professional Certification · [Verify Credential](https://certly.io/)
-* *Additional Verified Credentials* — [Verify Badge](https://certly.io/)
 
 ---
 
