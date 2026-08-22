@@ -1,15 +1,14 @@
 # Anmol Maniyar
 
-<a href="https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8">
-  <img src="badges/AWS%20Certified%20ML%20Associate.png" width="110" alt="AWS Certified Machine Learning Engineer Associate" align="right" />
-</a>
-
-I build software focused on local-first AI infrastructure, low-latency speech pipelines, and scalable data systems.
-
-<p>
-  <a href="https://linkedin.com/in/anmol-maniyar"><img src="https://img.shields.io/badge/LinkedIn-Anmol%20Maniyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:amaniyar000@gmail.com"><img src="https://img.shields.io/badge/Email-amaniyar000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<p align="right">
+  <a href="https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8">
+    <img src="badges/AWS%20Certified%20ML%20Associate.png" width="130" alt="AWS Certified Machine Learning – Associate" align="right" />
+  </a>
 </p>
+
+**Open-source software engineer & systems builder**
+
+I build **local-first AI systems, low-latency speech pipelines, and data infrastructure** — with an emphasis on privacy, deterministic behavior, and software that runs close to the machine.
 
 ---
 
@@ -20,15 +19,27 @@ I build software focused on local-first AI infrastructure, low-latency speech pi
 
 ---
 
-### Systems & Tech
+### Engineering & Systems Focus
 
-* **AI & Edge ML**: ONNX Runtime, `whisper.cpp`, Silero VAD, Supertonic-3, Kitten TTS, PyTorch, model quantization
-* **Data & Storage**: Snowflake, PostgreSQL, Advanced SQL, Redis, SQLite
-* **Cloud & Infra**: AWS, Microsoft Azure, Docker, Nginx, Linux / systemd daemons
-* **Languages**: Python, Rust, C++, SQL, Bash
+```text
+Local AI            → on-device inference · ONNX Runtime · model quantization
+Speech Systems      → STT (whisper.cpp, Silero VAD) · neural TTS (Supertonic-3, Kitten) · streaming audio
+Systems Engineering → Linux daemons · systemd · POSIX · Docker · Nginx
+Data Infrastructure → Snowflake · PostgreSQL · Advanced SQL · Redis · SQLite
+Core Languages      → Python · Rust · C++ · SQL · Bash
+Cloud Platforms     → Amazon Web Services (AWS) · Microsoft Azure
+```
+
+---
+
+### Open Source
+
+Most of my work is driven by a simple question:
+
+> *Can this system be made more local, deterministic, observable, and efficient?*
 
 ---
 
 ### Get in Touch
 
-Feel free to reach out via [Email](mailto:amaniyar000@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/anmol-maniyar).
+[Email](mailto:amaniyar000@gmail.com) · [LinkedIn](https://linkedin.com/in/anmol-maniyar) · [GitHub](https://github.com/Anmol-M-0) · [Credly](https://www.credly.com/badges/823729e8-e01d-41a6-982a-15a6899c48f8)
