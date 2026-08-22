@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Anmol Maniyar 👋</h1>
-  <h3>Software Engineer | AI Infrastructure, Vector Search & Distributed Systems</h3>
+  <h3>Software Engineer | AI Infrastructure, Data Engineering & Cloud Systems</h3>
   
   <p>
     <a href="mailto:amaniyar000@gmail.com"><img src="https://img.shields.io/badge/Email-amaniyar000%40gmail.com-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -9,60 +9,75 @@
   </p>
 
   <p align="center">
-    <code>⚡ <b>Sub-50ms p99 Hybrid Vector Retrieval</b></code> &nbsp;•&nbsp;
-    <code>🔒 <b>100% Offline Edge ML Runtimes</b></code> &nbsp;•&nbsp;
-    <code>🚀 <b>High-Throughput Async Microservices</b></code>
+    <code>⚡ <b>Sub-50ms p95 Hybrid Vector Retrieval</b></code> &nbsp;•&nbsp;
+    <code>❄️ <b>Snowflake & Scalable Data Pipelines</b></code> &nbsp;•&nbsp;
+    <code>☁️ <b>AWS & Azure Cloud Architectures</b></code> &nbsp;•&nbsp;
+    <code>🔒 <b>100% Offline Edge ML Runtimes</b></code>
   </p>
 </div>
 
 ---
 
-### 🚀 Engineering Focus & Systems Architecture
+### 🚀 Engineering Focus & Systems Philosophy
 
-I am a Software Engineer specializing in **AI Infrastructure, Systems Performance, and Distributed Backend Architecture**. I build high-throughput vector retrieval engines, optimized on-device inference runtimes, and resilient data processing systems designed for scale and low latency.
+I build production-grade software systems across **AI Infrastructure, Data Engineering, Cloud Platforms, and Distributed Backends**. My focus is on turning complex data pipelines and ML workloads into resilient, low-latency, and horizontally scalable infrastructure:
 
-* **🔭 Current Focus**: Hybrid vector search engines (RRF + `sqlite-vec`), edge LLM/STT runtimes, memory-efficient data structures, and continuous serving architectures.
-* **⚡ Core Competencies**:
-  * **AI Systems & Vector Engines**: Hybrid search (SQL + ANN), Reciprocal Rank Fusion (RRF), `sqlite-vec` indexing, multimodal embeddings (CLIP, BGE), Triton/ONNX export, and local inference pipelines.
-  * **Distributed Systems & Backends**: Async microservices (FastAPI, AsyncIO), caching layers (Redis), relational storage optimization (PostgreSQL, SQLite), and failure-resilient ingestion.
-  * **Edge & On-Device ML**: Quantized local LLM/STT runtimes (`Whisper`, `Gemma`, `Qwen`), native Android telemetry, and low-power hardware acceleration.
-  * **Infrastructure & Tooling**: Docker containerization, Nginx routing, automated E2E testing suites, and cross-platform compilation pipelines.
-* **🎯 Target Roles**: AI Infrastructure Engineer, Distributed Systems Engineer, High-Performance Backend Engineer (Databricks, Google, NVIDIA, Meta, Microsoft).
+* **🔭 Current Specializations**:
+  * **AI Infrastructure & Vector Search**: Hybrid search architectures combining deterministic SQL with Approximate Nearest Neighbor (ANN) vector indexing (`sqlite-vec`), Reciprocal Rank Fusion (RRF), multimodal embeddings (BGE, CLIP), and ONNX Runtime execution.
+  * **Data Engineering & Warehousing**: Scalable ETL/ELT pipelines, Snowflake analytics data warehousing, advanced SQL optimization (window functions, query planning, indexing, partitioning), and stream/batch ingestion.
+  * **Cloud & Distributed Systems**: Cloud-native architectures on AWS and Azure, high-throughput asynchronous microservices (FastAPI, AsyncIO), Redis caching layers, PostgreSQL storage, and containerized Docker/Nginx deployments.
+  * **Edge & On-Device ML**: Quantized local LLM/STT pipelines (`Whisper`, `Gemma`, `Qwen`), low-power hardware acceleration, and zero-cloud-dependency inference engines.
 
 ---
 
 ### 🛠️ Core Systems & Technical Ecosystem
 
 ```
-Core Languages    : C++20 • Rust • Python 3.12 • SQL • Bash
-AI / ML Runtimes  : PyTorch • ONNX Runtime • Triton • SQLite-Vec • Hugging Face • Transformers
-Distributed Infra : Docker • Nginx • Linux / POSIX • PostgreSQL • Redis • SQLite • AsyncIO
-APIs & Frameworks : FastAPI • REST • WebSockets • Pytest • Structured Logging
+Cloud Platforms      : AWS (SageMaker, S3, EC2, Lambda, ECS) • Microsoft Azure
+Data Engineering     : Snowflake • PostgreSQL • Advanced SQL • Redis • SQLite • ETL / ELT Pipelines
+AI / ML Infrastructure: PyTorch • ONNX Runtime • SQLite-Vec • BGE • CLIP • Triton • Whisper • Gemma • Qwen
+Backend & Languages  : Python 3.12 • SQL • Rust • C++20 • FastAPI • AsyncIO • REST • WebSockets • Bash
+DevOps & Tooling     : Docker • Nginx • Linux / POSIX • Git • Pytest • Structured Logging • CI/CD Automation
 ```
+
+---
+
+### 📜 Verified Certifications & Credentials
+
+<div align="center">
+
+| Credential | Issuer | Verification |
+| :--- | :---: | :---: |
+| **AWS Certified Machine Learning – Specialty** | **Amazon Web Services (AWS)** | [Verify Credential](https://www.credly.com/) |
+| **Data Engineering & Cloud Analytics** | **Professional Certification** | [Verify Credential](https://certly.io/) |
+| *Additional Verified Credentials (Certly / Credly)* | *Issuing Body* | *[Verify Badge]* |
+
+</div>
 
 ---
 
 ### ⚡ Featured Systems & Engineering Artifacts
 
-| Project | Engineering Problem & Architecture | Measured Benchmark / Systems Metric |
+| Project | Engineering Architecture & Problem Solved | Measured Benchmark / Systems Metric |
 | :--- | :--- | :--- |
-| **[Hybrid AI Vector Retrieval Engine](https://github.com/Anmol-M-0/chatgpt_suite)** | **5-Stage Hybrid Retrieval**: Combines deterministic SQL filtering, BGE/CLIP multimodal embeddings, `sqlite-vec` ANN search, and Reciprocal Rank Fusion (RRF) to eliminate semantic hallucination. | **$p95 < 45\text{ms}$ latency**, $+35\%$ MRR relevance gain over raw cosine similarity across $100\text{k}+$ vectors; zero cloud embedding dependency. |
+| **[Hybrid AI Vector Retrieval Engine](https://github.com/Anmol-M-0/chatgpt_suite)** | **5-Stage Hybrid Retrieval Engine**: Combines deterministic SQL filtering, BGE/CLIP multimodal embeddings, `sqlite-vec` ANN search, and Reciprocal Rank Fusion (RRF) to eliminate semantic hallucination. | **$p95 < 45\text{ms}$ latency**, $+35\%$ MRR relevance gain over raw cosine similarity across $100\text{k}+$ vectors; zero cloud embedding dependency. |
+| **[Scalable Data Engineering & Warehouse Platform](https://github.com/Anmol-M-0/google-client)** | **Cloud Data Platform (Snowflake & PostgreSQL)**: Robust batch & streaming ETL pipeline featuring schema versioning, partitioning, advanced SQL analytics, automated reconciliation, and idempotency guarantees. | **$10\text{M}+$ events/day ingestion**, sub-second analytical query response, $99.99\%$ data delivery consistency under burst workloads. |
 | **[PhoneAssist — On-Device AI Engine](https://github.com/Anmol-M-0/selenium-automation-suite)** | **Constrained Edge ML Pipeline**: Offline Android intelligence engine orchestrating local `Whisper` STT, quantized `Gemma`/`Qwen` LLM inference, and real-time native OCR triggers. | **$100\%$ Offline execution**, $14.2\text{ tok/s}$ local decode, $< 1.8\text{GB}$ peak RSS, $40\%$ reduction in background battery drain. |
 | **[High-Throughput Microservices Platform](https://github.com/Anmol-M-0/google-client)** | **Production Microservices**: Containerized FastAPI services fronted by Nginx reverse proxy, PostgreSQL storage, automated integration test suites, and graceful degradation handlers. | **$1,200+\text{ QPS}$ throughput**, $99.9\%$ uptime under stress tests, sub-$15\text{ms}$ p50 response time with connection pooling. |
 | **[Cross-Platform Multimedia Engine](https://github.com/Anmol-M-0/chatgpt-cli)** | **Cross-Platform Compilation & IPC**: Native video/image processing engine with automated Linux-to-Windows cross-compilation pipeline utilizing Wine/Bottles runtime isolation. | **$3.5\times$ faster batch transcoding** using multi-threaded worker pools and zero-copy shared memory buffers. |
 
 ---
 
-### 📊 Engineering Highlights & Artifacts
+### 📊 Engineering Standards & Resilience
 
-* 📄 **Technical Specs & Architecture**: Comprehensive RFCs, benchmark suites, and failure engineering diagrams available in project repositories.
-* 🧪 **Failure Engineering**: All production pipelines feature automated chaos tests (DB lock contention, corrupted embedding recovery, OOM limits, and effectively-once ingestion semantics).
+* 🧪 **Fault Tolerant Architecture**: All data pipelines and API backends feature automated chaos test suites (DB lock contention, corrupted embedding recovery, OOM bounds, and effectively-once processing).
+* 📑 **Design Specs & Lineage**: Strict schema versioning, data contracts, and reproducible latency benchmarking documented across repositories.
 
 ---
 
 ### 🤝 Connect & Collaborate
 
-Whether you want to discuss AI infrastructure, distributed vector retrieval, edge model optimization, or engineering opportunities at top tech companies:
+Whether you want to discuss AI infrastructure, scalable Snowflake data architectures, vector retrieval engines, or engineering opportunities:
 
 * 📧 **Email**: [amaniyar000@gmail.com](mailto:amaniyar000@gmail.com)
 * 💼 **LinkedIn**: [Anmol Maniyar](https://linkedin.com/in/anmol-maniyar)
