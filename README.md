@@ -36,7 +36,7 @@ Cloud Platforms     → Amazon Web Services (AWS) · Microsoft Azure
 
 Most of my work is driven by a simple question:
 
-> *Can this system be made more local, deterministic, observable, and efficient?*
+> *Can this system be made more deterministic, observable, and efficient?*
 
 ---
 
