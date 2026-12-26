@@ -60,7 +60,7 @@ flowchart LR
 ### Technical Focus
 
 ```text
-Rust & ML Systems   → Burn (Flex CPU) · decision LLMs · #![forbid(unsafe_code)] engines · pure-Rust allocators
+Rust & ML Systems   → Burn (Flex CPU) · decision LLMs · Safe engines · pure-Rust allocators
 AI Infrastructure   → inference serving · vector / RAG memory backends · reproducible evaluation & calibration
 Agentic AI          → decoupled IPC / SQLite WAL buses · epoch fencing · HITL checkpoints · local-first orchestration
 Speech & Edge AI    → Whisper STT · Silero VAD · OpenVoiceOS · streaming neural TTS · Wayland / D-Bus
